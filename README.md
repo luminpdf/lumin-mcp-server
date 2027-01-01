@@ -47,6 +47,21 @@ Add the following configuration to your `claude_desktop_config.json` file:
 }
 ```
 
+### For Agent Foundation (a13n) Users
+
+Lumin is listed as a built-in remote MCP preset in [Agent Foundation (a13n)](https://a13n.dev/integrations/#lumin). Harness UI YAML configuration:
+
+```yaml
+schema_version: "2"
+kind: mcp_server
+id: mcp-lumin
+name: Lumin
+transport:
+  url: https://mcp.luminpdf.com/mcp
+  oauth:
+    registration: dcr
+```
+
 Support for additional MCP clients will be added soon.
 
 ---
